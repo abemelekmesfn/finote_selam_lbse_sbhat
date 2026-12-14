@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import axios from 'axios'
 import './styles.css'
 
-const api = axios.create({ baseURL: 'http://localhost:8000/api/' })
+const api = axios.create({ baseURL: 'https://finote-selam-lbse-sbhat.onrender.com/api/' })
 const today = () => new Date().toISOString().slice(0, 10)
 
 function App() {
