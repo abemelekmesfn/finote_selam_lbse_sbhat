@@ -4,7 +4,11 @@ import "./styles.css";
 import "./responsive.css";
 
 const apiHost = window.location.hostname || "localhost";
-const api = axios.create({ baseURL: `http://${apiHost}:8000/api/` });
+const apiBaseUrl =
+  import.meta.env.VITE_API_BASE_URL || `http://${apiHost}:8000/api/`;
+const api = axios.create({
+  baseURL: apiBaseUrl.endsWith("/") ? apiBaseUrl : `${apiBaseUrl}/`,
+});
 const getToday = () => new Date().toISOString().slice(0, 10);
 
 const getApiErrorMessage = (error) => {
