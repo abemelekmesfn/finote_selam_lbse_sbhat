@@ -1,0 +1,239 @@
+/* Visible form labels and text on every screen */
+:root {
+  color-scheme: light;
+}
+
+label,
+.form-group label,
+.card label,
+.modal label {
+  color: #1e293b !important;
+  opacity: 1 !important;
+}
+
+input,
+select,
+textarea,
+input::placeholder,
+textarea::placeholder {
+  color: #0f172a !important;
+  -webkit-text-fill-color: #0f172a;
+  opacity: 1;
+}
+
+select option {
+  color: #0f172a;
+  background: #ffffff;
+}
+
+/* Mobile and tablet layout */
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#root {
+  margin: 0;
+  border: 0;
+  text-align: left;
+}
+
+button,
+input,
+select,
+textarea,
+.btn,
+.tab-btn {
+  min-height: 44px;
+}
+
+input,
+select,
+textarea {
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding-bottom: 24px;
+  }
+
+  header {
+    position: relative;
+    padding: 14px 12px;
+  }
+
+  .header-inner {
+    align-items: flex-start;
+  }
+
+  .brand-text {
+    width: 100%;
+  }
+
+  .brand-text h1 {
+    font-size: 1rem;
+    line-height: 1.35;
+  }
+
+  .brand-text p {
+    font-size: 0.78rem;
+  }
+
+  .header-actions {
+    width: 100%;
+  }
+
+  .header-actions button {
+    flex: 1;
+  }
+
+  .container {
+    width: 100%;
+    margin-top: 12px;
+    padding: 0 10px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .stat-card {
+    min-width: 0;
+    padding: 12px;
+  }
+
+  .stat-label {
+    min-height: 38px;
+    font-size: 0.75rem;
+  }
+
+  .stat-value {
+    font-size: 1.45rem;
+  }
+
+  .tabs {
+    margin: 0 -10px 14px;
+    padding: 4px 10px 8px;
+    scroll-snap-type: x mandatory;
+  }
+
+  .tab-btn {
+    flex: 0 0 auto;
+    min-height: 48px;
+    padding: 9px 12px;
+    font-size: 0.82rem;
+    scroll-snap-align: start;
+  }
+
+  .card {
+    padding: 14px 12px;
+    border-radius: 12px;
+  }
+
+  .card-header {
+    align-items: flex-start;
+  }
+
+  .card-title {
+    font-size: 0.98rem;
+  }
+
+  .form-grid,
+  .form-grid > * {
+    width: 100%;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .form-group {
+    min-width: 0;
+  }
+
+  .code-picker-box {
+    padding: 10px;
+  }
+
+  .code-chips {
+    max-height: 180px;
+  }
+
+  .code-chip {
+    max-width: 100%;
+    min-height: 44px;
+  }
+
+  .table-wrap {
+    width: 100%;
+    margin: 0 -12px;
+    padding: 0 12px;
+  }
+
+  table {
+    min-width: 680px;
+  }
+
+  .modal-backdrop {
+    align-items: flex-end;
+    padding: 0;
+  }
+
+  .modal {
+    max-width: 100%;
+    max-height: 88vh;
+    border-radius: 16px 16px 0 0;
+  }
+
+  .lock-card {
+    max-width: calc(100vw - 28px);
+    padding: 24px 16px;
+  }
+
+  .lock-card h2 {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .stat-card {
+    padding: 10px;
+  }
+
+  .header-actions button,
+  .card button,
+  .card .btn {
+    width: 100%;
+  }
+
+  .header-actions {
+    gap: 6px;
+  }
+
+  .showcase-banner {
+    align-items: flex-start;
+  }
+
+  .showcase-banner img {
+    width: 100%;
+  }
+}
+
+@media (hover: none) {
+  button,
+  .code-chip,
+  .tab-btn {
+    touch-action: manipulation;
+  }
+}
